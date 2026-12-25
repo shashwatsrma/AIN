@@ -1,0 +1,1094 @@
+[
+    {
+        "chunk_id": "ain_front_matter",
+        "title": "सवारी तथा यातायात व्यवस्था ऐन, २०४९ — प्रारम्भिक विवरण",
+        "token_count": 310,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch1_१",
+        "title": "संक्षिप्त नाम र प्रारम्भ :",
+        "token_count": 40,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch1_२",
+        "title": "परिभाषा :",
+        "token_count": 1518,
+        "exceeds_limit": true
+    },
+    {
+        "chunk_id": "ain_ch2_३",
+        "title": "ठूलो सवारी :",
+        "token_count": 34,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch2_४",
+        "title": "मझौला सवारी :",
+        "token_count": 43,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch2_५",
+        "title": "सानो सवारी :",
+        "token_count": 35,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch2_६",
+        "title": "सार्वजनिक सवारी :",
+        "token_count": 194,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch2_७",
+        "title": "पर्यटक सवारी :",
+        "token_count": 67,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch2_८",
+        "title": "निजी सवारी :",
+        "token_count": 77,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch2_९",
+        "title": "सरकारी सवारी :",
+        "token_count": 78,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch2_१०",
+        "title": "संस्थानको सवारी :",
+        "token_count": 82,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch2_११",
+        "title": "कूटनीतिक सुविधा प्राप्त सवारी :",
+        "token_count": 98,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch2_१२",
+        "title": "अन्य प्रयोजनको निम्ति प्रयोग गर्न नहुने :",
+        "token_count": 82,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_१३",
+        "title": "प्रवेश दर्ता गराउनु पर्नेः",
+        "token_count": 142,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_१४",
+        "title": "सवारी दर्ता गराउनु पर्ने :",
+        "token_count": 96,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_१५",
+        "title": "सवारी दर्ता गराउन दरखास्त दिनु पर्ने :",
+        "token_count": 388,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_१६",
+        "title": "सवारी दर्ताको प्रमाणपत्र :",
+        "token_count": 257,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_१७",
+        "title": "सडकमा चल्न सक्ने सक्षमताको प्रमाणपत्र दिनु पर्ने :",
+        "token_count": 138,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_१८",
+        "title": "संयुक्त दर्ता :",
+        "token_count": 69,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_१९",
+        "title": "अस्थायी दर्ता :",
+        "token_count": 136,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२०",
+        "title": "अस्थायी दर्ताको लागि दरखास्त :",
+        "token_count": 150,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२१",
+        "title": "अस्थायी दर्ताको प्रमाणपत्र :",
+        "token_count": 134,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२२",
+        "title": "सवारी ल्याउनु पर्ने :",
+        "token_count": 88,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२३",
+        "title": "सवारीको जाँचबुझको लागि मापदण्ड तोक्न सकिने :",
+        "token_count": 170,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२४",
+        "title": "सवारी दर्ता गर्न इन्कार गर्न सकिने :",
+        "token_count": 207,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२५",
+        "title": "दर्ताको मान्यता :",
+        "token_count": 107,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२६",
+        "title": "जानकारी दिनु पर्ने :",
+        "token_count": 95,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२७",
+        "title": "सरूवा दर्ता :",
+        "token_count": 155,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२८",
+        "title": "सवारीको लगत राख्नु पर्ने :",
+        "token_count": 106,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_२९",
+        "title": "अनुमति नलिई विदेशी सवारी चलाउन नहुने :",
+        "token_count": 34,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३०",
+        "title": "विदेशी सवारी चलाउन अनुमति दिने :",
+        "token_count": 66,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३१",
+        "title": "दर्ताको प्रमाणपत्र नवीकरण :",
+        "token_count": 245,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३२",
+        "title": "अधिकार प्राप्त अधिकारीले सूचना गर्न सक्ने :",
+        "token_count": 77,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३३",
+        "title": "नवीकरण सम्बन्धी विशेष व्यवस्था :",
+        "token_count": 101,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३४",
+        "title": "दर्ताको प्रमाणपत्र स्वतः रद्द हुने :",
+        "token_count": 95,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३५",
+        "title": "पुनः दर्ता हुन सक्ने :",
+        "token_count": 104,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३६",
+        "title": "सवारी धनीको ठेगाना बदलिएमा सूचना गर्नुपर्ने :",
+        "token_count": 95,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३७",
+        "title": "सवारीको नामसारी :",
+        "token_count": 383,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३८",
+        "title": "दर्ता परिवर्तन गर्न नहुने :",
+        "token_count": 53,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_३९",
+        "title": "स्वीकृति नलिई हेरफेर गर्न नहुने :",
+        "token_count": 192,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_४०",
+        "title": "दर्ताको प्रमाणपत्र स्थगित गर्न सक्ने :",
+        "token_count": 344,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_४१",
+        "title": "दर्ताको प्रमाणपत्र खारेज गर्ने :",
+        "token_count": 181,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_४२",
+        "title": "नवीकरण दस्तुर मिन्हा दिने :",
+        "token_count": 116,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_४३",
+        "title": "दर्ताको प्रमाणपत्रको प्रतिलिपि दिने :",
+        "token_count": 156,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch3_४४",
+        "title": "विवरण पेश गर्नु पर्ने :",
+        "token_count": 191,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_४५",
+        "title": "सवारी चलाउन नहुने :",
+        "token_count": 24,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_४६",
+        "title": "सवारी चलाउन दिन नहुने :",
+        "token_count": 36,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_४७",
+        "title": "चालकको लागि अयोग्यता :",
+        "token_count": 290,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_४८",
+        "title": "चालक अनुमतिपत्रको लागि दरखास्त :",
+        "token_count": 134,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_४९",
+        "title": "दरखास्तवालाको परीक्षण :",
+        "token_count": 139,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५०",
+        "title": "चालक अनुमतिपत्र दिने :",
+        "token_count": 140,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५१",
+        "title": "परीक्षणकालमा रहने :",
+        "token_count": 89,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५२",
+        "title": "विदेशी राष्ट्रबाट प्राप्त चालक अनुमतिपत्रको मान्यता :",
+        "token_count": 84,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५३",
+        "title": "अन्तर्राष्ट्रिय चालक अनुमतिपत्र स्वतः मान्य हुने :",
+        "token_count": 36,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५४",
+        "title": "चालक अनुमतिपत्रको वैधता :",
+        "token_count": 83,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५५",
+        "title": "चालक अनुमतिपत्रमा अरू सवारी समावेश गर्ने :",
+        "token_count": 193,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५६",
+        "title": "चालक अनुमतिपत्रको नवीकरणः",
+        "token_count": 218,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५७",
+        "title": "चालक अनुमतिपत्र स्वतः रद्द हुने :",
+        "token_count": 95,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५८",
+        "title": "नवीकरण गराउँदा निरोगिताको प्रमाणपत्र पेश गर्नु पर्ने :",
+        "token_count": 48,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_५९",
+        "title": "चालकको ठेगाना बदलिएमा सूचना गर्नु पर्ने :",
+        "token_count": 77,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_६०",
+        "title": "चालक अनुमतिपत्र निलम्बन गर्न सकिने :",
+        "token_count": 63,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_६१",
+        "title": "चालक अनुमतिपत्र खारेज गर्न सकिने :",
+        "token_count": 89,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch4_६२",
+        "title": "चालक अनुमतिपत्रको प्रतिलिपि दिने :",
+        "token_count": 157,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_६३",
+        "title": "अनुमतिपत्र नलिई परिचालकको काम गर्न नहुने :",
+        "token_count": 37,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_६४",
+        "title": "परिचालकको काममा लगाउन नहुने :",
+        "token_count": 37,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_६५",
+        "title": "परिचालकको लागि अयोग्यता :",
+        "token_count": 63,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_६६",
+        "title": "परिचालक अनुमतिपत्रको लागि दरखास्त दिने :",
+        "token_count": 138,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_६७",
+        "title": "परिचालक अनुमतिपत्र दिने :",
+        "token_count": 134,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_६८",
+        "title": "परिचालक अनुमतिपत्रको नवीकरण :",
+        "token_count": 231,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_६९",
+        "title": "परिचालक अनुमतिपत्र स्वतः रद्द हुने :",
+        "token_count": 99,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_७०",
+        "title": "परिचालकको ठेगाना बदलिएमा सूचना गर्नु पर्ने :",
+        "token_count": 80,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_७१",
+        "title": "परिचालक अनुमतिपत्र निलम्बन गर्न सकिने :",
+        "token_count": 67,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_७२",
+        "title": "परिचालक अनुमतिपत्र खारेज गर्न सकिने :",
+        "token_count": 97,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch5_७३",
+        "title": "परिचालक अनुमतिपत्रको प्रतिलिपि दिनेः",
+        "token_count": 146,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_७४",
+        "title": "बाटो निर्धारण गर्ने :",
+        "token_count": 39,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_७५",
+        "title": "बाटो इजाजतपत्र नलिई यातायात सेवा सञ्चालन गर्न नहुने :",
+        "token_count": 47,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_७६",
+        "title": "बाटो ईजाजतपत्रको लागि दरखास्त :",
+        "token_count": 66,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_७७",
+        "title": "बाटो इजाजतपत्र दिनु पर्ने :",
+        "token_count": 108,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_७८",
+        "title": "बाटो इजाजतपत्र दिंदा जाँचनु पर्ने कुराहरू :",
+        "token_count": 118,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_७९",
+        "title": "बाटो परिवर्तन गर्नु परेमा :",
+        "token_count": 126,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८०",
+        "title": "बहु बाटो इजाजतपत्र दिन सकिने :",
+        "token_count": 132,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८१",
+        "title": "पटके बाटो इजाजतपत्र :",
+        "token_count": 133,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८२",
+        "title": "बाटो इजाजतपत्र दिन इन्कार गर्न सकिने :",
+        "token_count": 227,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८३",
+        "title": "बाटो इजाजतपत्र नवीकरण :",
+        "token_count": 224,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८४",
+        "title": "बाटो इजाजतपत्र स्वतः रद्द हुने :",
+        "token_count": 104,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८५",
+        "title": "पुनः बाटो इजाजतपत्र दिन सकिने :",
+        "token_count": 106,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८६",
+        "title": "बाटो इजाजतपत्र स्थगित गर्न सकिने :",
+        "token_count": 241,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८७",
+        "title": "बाटो इजाजतपत्र रद्द गर्न सकिने :",
+        "token_count": 75,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८८",
+        "title": "बाटो इजाजतपत्रको प्रतिलिपि दिने :",
+        "token_count": 186,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_८९",
+        "title": "जाँचपास गराउनु पर्ने :",
+        "token_count": 68,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९०",
+        "title": "जाँचपासको लागि दरखास्त :",
+        "token_count": 51,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९१",
+        "title": "जाँचपासको प्रमाणपत्र दिनुपर्ने :",
+        "token_count": 83,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९२",
+        "title": "पुनः जाँचपास गराउनु पर्ने :",
+        "token_count": 209,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९३",
+        "title": "यातायात सेवाको नाम पञ्जीकृत गर्नु पर्ने :",
+        "token_count": 260,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९४",
+        "title": "यातायात सेवा सञ्चालन गर्ने अनुमतिपत्रको नवीकरण :",
+        "token_count": 198,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९५",
+        "title": "यातायात सेवा सञ्चालन गर्ने अनुमतिपत्र स्वतः रद्द हुने :",
+        "token_count": 97,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९६",
+        "title": "भाडा निर्धारण गर्ने :",
+        "token_count": 102,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९७",
+        "title": "परिचयपत्र नझुण्ड्याएको व्यक्तिले यात्री टिकट बेच्न नहुने :",
+        "token_count": 67,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९८",
+        "title": "यात्री टिकटको ढाँचा :",
+        "token_count": 61,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_९९",
+        "title": "माल ढुवानी गर्दा माल ढुवानीको विवरण सहितको बील दिनु पर्ने :",
+        "token_count": 75,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१००",
+        "title": "यात्री–सूची तयार गर्नु पर्ने :",
+        "token_count": 122,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१०१",
+        "title": "यात्री र मालसामान सुरक्षित रूपमा पुर्‍याउनु पर्ने :",
+        "token_count": 181,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१०२",
+        "title": "सीटभन्दा बढी यात्री राख्न नहुने :",
+        "token_count": 38,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१०३",
+        "title": "यात्रा विश्राम गर्नु पर्ने :",
+        "token_count": 40,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१०४",
+        "title": "चालकको पालो फेर्नु पर्ने :",
+        "token_count": 62,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१०५",
+        "title": "टिकट नलिई यात्रा गर्नमा प्रतिबन्ध :",
+        "token_count": 40,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१०६",
+        "title": "बाटोको नक्सा र समय तालिकाको जानकारी गराउने :",
+        "token_count": 130,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१०७",
+        "title": "सीट सुरक्षित राख्नु पर्ने :",
+        "token_count": 164,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१०८",
+        "title": "सुरक्षाकर्मी राख्न सकिने :",
+        "token_count": 94,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१०९",
+        "title": "अनुचित व्यवहार गर्न नहुने :",
+        "token_count": 28,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_११०",
+        "title": "सार्वजनिक सवारीमा धूम्रपान गर्न नहुने :",
+        "token_count": 21,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_१११",
+        "title": "चालकसँग कुरा गर्न नहुने :",
+        "token_count": 40,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_११२",
+        "title": "फेला परेको मालसामान बुझाउनु पर्ने :",
+        "token_count": 86,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_११३",
+        "title": "यात्री लिन इन्कार गर्न नहुने :",
+        "token_count": 46,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch6_११४",
+        "title": "नेपाल सरकारको विशेष अधिकार :",
+        "token_count": 53,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_११५",
+        "title": "सवारीको गति निर्धारण :",
+        "token_count": 183,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_११६",
+        "title": "सवारीको वजन :",
+        "token_count": 54,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_११७",
+        "title": "सवारीमा राखिने मानिस र मालसामानको हद तोक्ने :",
+        "token_count": 90,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_११८",
+        "title": "सवारी चलाउन प्रतिबन्ध लगाउने :",
+        "token_count": 80,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_११९",
+        "title": "ट्राफिक सङ्केत टाँस्ने, टाँग्ने वा जडान गर्ने :",
+        "token_count": 136,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२०",
+        "title": "ट्राफिक सङ्केतको पालन गर्नु पर्ने :",
+        "token_count": 53,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२१",
+        "title": "पार्किङ्ग स्थान तथा बस बिसौनी निर्धारण गर्ने :",
+        "token_count": 58,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२२",
+        "title": "सवारीलाई खतरा हुने किसिमबाट राख्न नहुने :",
+        "token_count": 111,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२३",
+        "title": "सवारीको अन्य भागमा मानिस राख्न नहुने :",
+        "token_count": 75,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२४",
+        "title": "चालकलाई बाधा पुग्ने काम गर्न नहुने :",
+        "token_count": 58,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२५",
+        "title": "आवागमनमा बाधा पार्न नहुने :",
+        "token_count": 76,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२६",
+        "title": "सार्वजनिक स्थानमा खाल्टो खन्दा साङ्केतिक चिन्ह राख्नु पर्ने :",
+        "token_count": 84,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२७",
+        "title": "सवारीमा सांकेतिक चिन्ह राख्नु पर्ने :",
+        "token_count": 60,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२८",
+        "title": "सवारीलाई मार्ग परिवर्तन गर्न र यात्रीलाई बन्धक बनाउन नहुने :",
+        "token_count": 100,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१२९",
+        "title": "दुर्घटनामा परेका सवारी र यात्रीको हानि नोक्सानी गर्न नहुने :",
+        "token_count": 74,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३०",
+        "title": "सवारी चलाउँदा सुरक्षापेटी तथा हेल्मेट लगाउनु पर्ने :",
+        "token_count": 84,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३१",
+        "title": "खोजेको बेला देखाउनु पर्ने :",
+        "token_count": 103,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३२",
+        "title": "सवारी रोक्नु पर्ने :",
+        "token_count": 155,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३३",
+        "title": "दुर्घटना भएमा चालकको कर्तव्य :",
+        "token_count": 137,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३४",
+        "title": "दुर्घटना परेको सवारीको निरीक्षण :",
+        "token_count": 53,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३५",
+        "title": "सवारी बायाँतिरबाट चलाउनु पर्ने :",
+        "token_count": 118,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३६",
+        "title": "पेटीबाट हिंड्नु पर्ने :",
+        "token_count": 52,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३७",
+        "title": "निर्धारित ठाउँबाट बाटो काट्नु पर्ने :",
+        "token_count": 56,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३८",
+        "title": "पाल्तु पशुपन्छी छाड्न नहुने :",
+        "token_count": 43,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१३९",
+        "title": "जानकारी दिनुपर्ने :",
+        "token_count": 103,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१४०",
+        "title": "घुम्ती निरीक्षक :",
+        "token_count": 94,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१४१",
+        "title": "चालकले आफ्नो अनुमतिपत्र अरूलाई दिन नहुने :",
+        "token_count": 31,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१४२",
+        "title": "मादक तथा अन्य लागू पदार्थ सेवन गर्न नहुने :",
+        "token_count": 34,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१४३",
+        "title": "राती सवारी चलाउँदा बत्ती बाल्नु पर्ने :",
+        "token_count": 39,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१४४",
+        "title": "अवस्था ठीक नभएको सवारी चलाउन नहुने :",
+        "token_count": 29,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१४५",
+        "title": "आवश्यक सहयोग पुर्‍याउने :",
+        "token_count": 30,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१४६",
+        "title": "प्रचार प्रसार गर्ने गराउनेः",
+        "token_count": 49,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch7_१४७",
+        "title": "लापरवाहीसाथ सवारी चलाउन नहुने :",
+        "token_count": 29,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch8_१४८",
+        "title": "सवारीको बीमा गराउनु पर्ने :",
+        "token_count": 86,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch8_१४९",
+        "title": "चालक, परिचालक, सुरक्षाकर्मी तथा अन्य कर्मचारीको बीमा :",
+        "token_count": 190,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch8_१५०",
+        "title": "यात्रीको बीमा :",
+        "token_count": 187,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch8_१५१",
+        "title": "यात्रीगुण्टाको बीमा :",
+        "token_count": 189,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch8_१५२",
+        "title": "तेस्रो पक्षको बीमा :",
+        "token_count": 202,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch9_१५३",
+        "title": "विभागको काम, कर्तव्य र अधिकार :",
+        "token_count": 257,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch9_१५४",
+        "title": "यातायात व्यवस्थापन समिति :",
+        "token_count": 91,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch9_१५५",
+        "title": "यातायात व्यवस्थापन समितिको काम, कर्तव्य र अधिकार :",
+        "token_count": 250,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch9_१५६",
+        "title": "परीक्षा समिति :",
+        "token_count": 190,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch9_१५७",
+        "title": "यातायात निरीक्षकको नियुक्ति :",
+        "token_count": 66,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch9_१५८",
+        "title": "यातायात निरीक्षकको काम, कर्तव्य र अधिकार :",
+        "token_count": 216,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch9_१५९",
+        "title": "प्रशिक्षण केन्द्र, कारखाना तथा वर्कसप सञ्चालन गर्न अनुमति लिनुपर्ने :",
+        "token_count": 197,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch10_१६०",
+        "title": "दण्ड सजाय :",
+        "token_count": 378,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch10_१६१",
+        "title": "ज्यान मरेमा हुने सजाय :",
+        "token_count": 449,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch10_१६२",
+        "title": "अङ्गभङ्ग भएमा हुने सजाय :",
+        "token_count": 250,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch10_१६३",
+        "title": "घा खर्च, कृया खर्च र क्षतीपूर्ति भराई दिने :",
+        "token_count": 564,
+        "exceeds_limit": true
+    },
+    {
+        "chunk_id": "ain_ch10_१६४",
+        "title": "यातायात निरीक्षक वा प्रहरीले तत्काल सजाय गर्न सक्ने :",
+        "token_count": 754,
+        "exceeds_limit": true
+    },
+    {
+        "chunk_id": "ain_ch11_१६५",
+        "title": "हानि नोक्सानी पुर्‍याउन नहुने :",
+        "token_count": 79,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१६६",
+        "title": "सवारी धनी वा व्यवस्थापकले तिर्नु पर्ने :",
+        "token_count": 89,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१६७",
+        "title": "सजाय नहुने :",
+        "token_count": 52,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१६८",
+        "title": "प्रतिस्पर्धात्मक ढङ्गबाट यातायात सेवा सञ्चालन गर्ने :",
+        "token_count": 62,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१६९",
+        "title": "निर्देशन दिन सक्ने :",
+        "token_count": 52,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७०",
+        "title": "अधिकार प्रत्यायोजन :",
+        "token_count": 48,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७१",
+        "title": "पुनरावेदन :",
+        "token_count": 68,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७२",
+        "title": "उजुर गर्ने हदम्याद र पुनरावेदन गर्ने म्याद :",
+        "token_count": 163,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७३",
+        "title": "सहयोग पुर्‍याउनु पर्ने :",
+        "token_count": 55,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७४",
+        "title": "अन्य सवारी साधनको चालकले यस ऐनको पालन गर्नु पर्नेः",
+        "token_count": 76,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७५",
+        "title": "असल नियतले गरेको कामको बचाउ :",
+        "token_count": 62,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७६",
+        "title": "विशेष अधिकार :",
+        "token_count": 42,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७६क",
+        "title": "नेपाल सरकार वादी हुने :",
+        "token_count": 47,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७७",
+        "title": "बाधा अडकाउ फुकाउने अधिकार :",
+        "token_count": 45,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७८",
+        "title": "अनुसूचीमा हेरफेर गर्न सक्ने :",
+        "token_count": 34,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१७९",
+        "title": "नियम बनाउने अधिकार :",
+        "token_count": 24,
+        "exceeds_limit": false
+    },
+    {
+        "chunk_id": "ain_ch11_१८०",
+        "title": "खारेजी र बचाउ :",
+        "token_count": 72,
+        "exceeds_limit": false
+    }
+]
