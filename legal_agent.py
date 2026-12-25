@@ -1,4 +1,7 @@
+from time import time
 from typing import TypedDict
+from urllib import response
+from click import prompt
 from langgraph.graph import StateGraph, START, END
 from langchain_ollama import ChatOllama
 import json
@@ -14,9 +17,10 @@ from compare_retrieval import (
 )
 
 llm = ChatOllama(
-    model="qwen3:4b-instruct-2507-q4_K_M",
+    model="qwen3:8b",
     temperature=0,
-    num_ctx=8192
+    num_ctx=8192,
+    num_predict=1024
 )
 
 class LegalRAGState(TypedDict):
@@ -130,7 +134,7 @@ Expected JSON:
 
     """
 
-    response = llm.invoke(prompt)
+    response = llm.invoke(prompt, format="json")
 
     print("\nQwen response:")
     print(response.content)
@@ -227,134 +231,20 @@ def retrieval_agent(state: LegalRAGState):
 
 def evidence_evaluation_agent(state: LegalRAGState):
 
-    import time
+    print("\n========== EVIDENCE SELECTION ==========")
 
-    print("\n========== EVIDENCE EVALUATION AGENT ==========")
-
-    question = state["question"]
     evidence = state["evidence"]
 
-    if not evidence:
-        return {"evaluated_evidence": []}
+    selected = evidence[:5]
 
-    BATCH_SIZE = 3
-
-    evaluations = {}
-
-    start_time = time.time()
-
-    for start in range(0, len(evidence), BATCH_SIZE):
-
-        batch = evidence[start:start + BATCH_SIZE]
-
-        evaluation_evidence = []
-
-        for offset, item in enumerate(batch):
-
-            evaluation_evidence.append({
-                "index": start + offset,
-                "section": item.get("clause_number"),
-                "title": item.get("title"),
-                "content": item.get("content")
-            })
-
-        print(
-            f"\nEvaluating chunks "
-            f"{start + 1} to {start + len(batch)} "
-            f"of {len(evidence)}"
-        )
-
-        prompt = f"""
-You are a Nepalese legal evidence evaluation assistant.
-
-Evaluate the following legal provisions against the user's question.
-
-USER QUESTION:
-{question}
-
-LEGAL PROVISIONS:
-{json.dumps(evaluation_evidence, ensure_ascii=False, indent=2)}
-
-For each provision, classify it as exactly one of:
-
-1. Directly relevant:
-   Establishes the main punishment or legal consequence.
-
-2. Supporting:
-   Establishes a related legal duty, responsibility,
-   condition, exception, or compensation.
-
-3. Irrelevant:
-   Does not meaningfully apply to the question.
-
-Important:
-- Distinguish bodily impairment from death.
-- Do not confuse criminal punishment with compensation.
-- Preserve the conditions of each provision.
-- Evaluate each provision independently.
-- Do not invent legal information.
-- Return exactly one evaluation for every input provision.
-- Preserve the original index field.
-
-Return ONLY valid JSON in this format:
-
-{{
-    "evaluations": [
-        {{
-            "index": 0,
-            "category": "Directly relevant",
-            "reason": "Explanation"
-        }}
-    ]
-}}
-"""
-
-        response = llm.invoke(prompt)
-
-        result = json.loads(response.content)
-
-        for item in result["evaluations"]:
-
-            evaluations[item["index"]] = item
-
-    print(
-        f"\nEvidence evaluation completed in "
-        f"{time.time() - start_time:.2f} seconds"
-    )
-
-    evaluated_evidence = []
-
-    for index, item in enumerate(evidence):
-
-        evaluation = evaluations.get(index)
-
-        if evaluation is None:
-
-            item["relevance"] = "Supporting"
-
-            item["relevance_reason"] = (
-                "No evaluation returned; retained for safety."
-            )
-
-        else:
-
-            item["relevance"] = evaluation["category"]
-
-            item["relevance_reason"] = evaluation["reason"]
-
-        evaluated_evidence.append(item)
-
-        print(
-            item.get("clause_number"),
-            "|",
-            item["relevance"]
-        )
+    for item in selected:
+        print("Selected:", item.get("clause_number"))
 
     return {
-        "evaluated_evidence": evaluated_evidence
+        "evaluated_evidence": selected
     }
 
-
+    
 def answer_generation_agent(state: LegalRAGState):
     import time
 
@@ -376,110 +266,29 @@ def answer_generation_agent(state: LegalRAGState):
     prompt = f"""
 You are a Nepalese legal assistant.
 
-Answer the user's question using only the legal evidence provided.
+Answer the user's question using only the provided legal evidence.
 
 USER QUESTION:
 {question}
 
 LEGAL EVIDENCE:
-{json.dumps(evidence, ensure_ascii=False, indent=2)}
+{json.dumps(evidence, ensure_ascii=False)}
 
 INSTRUCTIONS:
-
 1. Answer in the same language as the user's question.
+2. Cite the relevant section and subsection numbers.
+3. Preserve all applicable conditions and exceptions.
+4. If punishment depends on another subsection, explain both.
+5. Distinguish punishment from compensation.
+6. Do not invent legal facts or penalties.
+7. If evidence is insufficient, clearly state the limitation.
+8. Answer directly and avoid unrelated provisions.
 
-2. Use only the legal evidence provided. Do not introduce
-   legal provisions, penalties, definitions, or facts that
-   are not supported by the evidence.
-
-3. Identify which provisions directly answer the question
-   and which provisions provide additional legal context.
-   Focus on the provisions that are actually applicable.
-
-4. Carefully preserve the conditions, exceptions,
-   limitations, thresholds, and requirements stated in
-   each legal provision.
-
-5. Do not assume that a legal condition is satisfied unless
-   the question or evidence establishes it. If an important
-   fact is missing, clearly identify it and explain the
-   possible legal outcomes conditionally.
-
-6. SUBSECTION DEPENDENCY CHECK — VERY IMPORTANT:
-
-   Before stating any punishment, examine the complete text
-   of every subsection of the directly relevant section.
-
-   a. Identify the main or base punishment first.
-
-   b. Check whether another subsection adds to, reduces,
-      replaces, or depends on the punishment in another
-      subsection.
-
-   c. If a subsection says that an additional punishment
-      applies alongside the punishment under another
-      subsection, you MUST explain both. Never present
-      the additional punishment as the entire punishment.
-
-   d. If a subsection specifies half of the main offender's
-      punishment, first identify the main offender's
-      applicable punishment, then explain the half-punishment
-      for the responsible person.
-
-   e. If the main punishment has different outcomes depending
-      on conditions, explain those outcomes separately.
-      Do not select one outcome unless the facts establish it.
-
-   f. Never omit an applicable subsection simply because
-      another subsection contains a more explicit fine or
-      punishment.
-
-   Example of the required reasoning:
-   If subsection (2) states that a fine is imposed in addition
-   to the punishment under subsection (1), explain the
-   punishment under subsection (1) AND the additional fine
-   under subsection (2). Do not report only the additional fine.
-
-7. Distinguish between different types of legal consequences,
-   such as criminal punishment, compensation, administrative
-   penalties, and procedural requirements, whenever relevant
-   to the question. Do not introduce distinctions that are
-   unrelated to the question.
-
-8. Clearly identify the person or authority to whom each
-   legal responsibility, right, or consequence applies.
-
-9. Cite the relevant section and subsection numbers for
-   every important legal conclusion. Ensure that the
-   explanation accurately reflects the cited provision.
-
-10. If the provided evidence is insufficient, incomplete,
-    or conflicting, explain the limitation instead of
-    guessing or presenting an uncertain conclusion as fact.
-
-11. Answer the actual question directly. Avoid unrelated
-    legal explanations, unnecessary repetition, and
-    unsupported assumptions.
-
-12. Present the answer in a clear and logical structure.
-    Use headings or numbered points when they improve
-    readability, but do not force an irrelevant structure.
-13. LEGAL ACCURACY CHECK:
-
-   Before producing the final answer:
-
-   - Verify every numerical value against the evidence.
-   - Never invent, estimate, or calculate a punishment
-     unless the evidence explicitly supports it.
-   - If a punishment depends on another subsection,
-     clearly explain that dependency.
-   - Preserve all alternative outcomes and conditions.
-   - Do not confuse the conditions of one provision
-     with those of another provision.
-   - If an exact punishment cannot be established,
-     state the legal rule without inventing a number.
 FINAL ANSWER:
 """
+    print("Evidence chunks:", len(evidence))
+    print("Prompt characters:", len(prompt))
+    print("Prompt words:", len(prompt.split()))
     print("Sending prompt to Qwen...")
     start_time = time.time()
 
@@ -565,7 +374,6 @@ if __name__ == "__main__":
         print(
             "Section:", item["clause_number"],
             "| Category:", item["relevance"],
-            "| Reason:", item["relevance_reason"]
         )
     print("\n========== FINAL RETRIEVED EVIDENCE ==========")
 
